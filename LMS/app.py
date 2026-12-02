@@ -4,6 +4,14 @@
 #From user side shows like journals--> Scholarly / Academic Journals,Trade / Professional Journals,Popular Magazines,Newspapers,Journals of Commentary / Opinion 
 
 class Book:
-    
-class journal:
+    def __init__(self,name,roolno):
+        self.name=name 
+        self.rollno=self.rollno
 
+
+
+class Library:
+
+
+while True :
+    
