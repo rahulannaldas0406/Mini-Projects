@@ -11,7 +11,15 @@ class Book:
 
 
 class Library:
-    #library has books
+    def __init__(self):
+        self.books=[]
+    def add_book(self,book):
+        self.books.append(book)
+        print(f"{book.title}","added succesfuly")
+
+    def show_books(self):
+        
+
 
 while True :
     
