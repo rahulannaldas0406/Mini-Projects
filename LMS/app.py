@@ -15,13 +15,13 @@ class Library:
         self.books=[]
     def add_book(self,book):
         self.books.append(book)
-        print(f"{book.title}","added succesfuly")
+        print(f"'{book.title}' added succesfuly")
 
     def show_books(self):
         if not self.books:
             print("No books available in library")
             return 
-        print("\n======\=====\====\=======")
+        print("\n======================")
 
         for book in self.books:
             status="issued" if book.issued else "Available"
@@ -47,6 +47,7 @@ class Library:
                 if book.issued:
                     book.issued=False
                     print(f"'{book.title}' returned successfully")
+                    return
                 else:
                     print(f"'{book.title}' wasn't not issued")
                     return
@@ -61,7 +62,7 @@ class Library:
                 print("\nBook Found")
                 print(f"title:{book.title}")
                 print(f"Author:{book.author}")
-                print(f"status:{book.status}")
+                print(f"status:{status}")
                 return
         print("Book Not found")
 
@@ -95,16 +96,18 @@ while True :
         library.show_books()
     elif choice=="3":
         title=input("Enter Book title issued:")
-        library.issue_book(book) 
+        library.issue_book(title) 
     elif choice=="4":
         title=input("Enter Book Title return:")
-        library.return_book(book)
+        library.return_book(title)
     elif choice=="5":
         title=input("Enter book Title to search:")
         library.search_book(title)
     elif choice=="6":
         title=input("Enter a book Title to remove:")
-        library.remove.book(title)
+        library.remove_book(title)
     elif choice=="7":
         print("Thank you for using library Management System")
         break 
+    else:
+        print("Invalid Choice,Please enter 1-7")
