@@ -1,0 +1,18 @@
+5 Classes of each attributes 
+
+
+
+[ ROUTE ]                      [ TRIP ]                       [ SEAT ]
+ ├── source                     ├── trip_id                    ├── seat_number ("1A")
+ ├── destination                ├── route ──────► (Route)      └── is_booked   (False)
+ ├── distance                   ├── bus_number
+ ├── duration                   ├── departure_time
+ └── cost                       └── seats ──────► [Seat 1, Seat 2...]
+
+[ PASSENGER ]                  [ BOOKING ] (The Glue / Ticket)
+ ├── name                       ├── pnr          ("PNR-4821")
+ └── phone                      ├── passenger ──► (Passenger)
+                                ├── trip      ──► (Trip)
+                                ├── seat      ──► (Seat)
+                                ├── booked_time
+                                └── status       ("CONFIRMED" / "CANCELLED")
