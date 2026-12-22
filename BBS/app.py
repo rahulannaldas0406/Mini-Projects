@@ -134,3 +134,6 @@ system.book_seat(t1, p1, 7)      # Ravi gets PNR-1
 system.book_seat(t1, p2, 7)      # Priya -> Waitlist Position 1
 system.book_seat(t1, p3, 7)      # Amit  -> Waitlist Position 2
 system.cancel_booking("PNR-1")   # Ravi cancels -> Priya gets Seat 7 (PNR-2)!
+
+#<-------Completed------->
+
