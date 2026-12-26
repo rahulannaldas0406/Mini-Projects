@@ -1,0 +1,13 @@
+[ users ]                    [ categories ]
+ ├── user_id (PK)             ├── category_id (PK)
+ └── name                     ├── user_id (FK ──► users)
+                              ├── name         ("Food")
+                              └── budget_limit (3000)
+
+            [ transactions ] (Each receipt links to both!)
+             ├── txn_id      (PK)
+             ├── user_id     (FK ──► users)
+             ├── category_id (FK ──► categories)
+             ├── amount      (150)
+             ├── date        ("2026-12-26")
+             └── note        ("Lunch")
